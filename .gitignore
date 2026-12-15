@@ -1,0 +1,13 @@
+*.md
+!README.md
+
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+.cxx/
+captures/
+*.apk
+sessions/
